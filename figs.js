@@ -345,11 +345,11 @@ var FIGS = (function () {
   lathe: { cards: ['선반의 4대 주요부'],
     cap: '선반의 4대 주요부 — 주축대 · 왕복대 · 심압대 · 베드',
     draw: function () {
-      var s = box(20, 192, 440, 24, { fill: C.grayM, r: 3, label: '베드', size: 15 });
+      var s = box(20, 192, 440, 24, { fill: C.grayM, r: 3 }) + t(400, 204, '베드', { a: 'm', b: 1, size: 15 });   /* 가운데는 에이프런이 덮어서 오른쪽에 */
       s += box(28, 84, 100, 108, { fill: C.blueL, c: C.blue, label: '주축대', ans: 1 });
       s += box(128, 100, 22, 76, { fill: C.grayM, r: 3 });
       s += callout(139, 102, 112, 60, '척', { a: 'e', size: 15 });
-      s += box(150, 120, 194, 36, { fill: C.grayL, r: 2, label: '가공물', size: 14, b: 0 });
+      s += box(150, 120, 194, 36, { fill: C.grayL, r: 2 }) + t(200, 129, '가공물', { a: 'm', size: 13 });   /* 중심선(y 138) 위쪽에 */
       s += line(140, 138, 364, 138, { dash: 'center', c: C.sub, w: 1 });
       s += box(362, 96, 90, 96, { fill: C.blueL, c: C.blue, label: '심압대', ans: 1 });
       s += poly([[362, 126], [362, 150], [344, 138]], { close: 1, fill: C.grayM, w: 1.4 });
