@@ -3,18 +3,78 @@
 @page{size:A4 portrait;margin:11mm}@media print{body,main,#worksheet{background:white;color:black;padding:0;margin:0;border:none;max-width:none}main>*:not(#worksheet),#worksheet button,.screen{display:none!important}.paper{display:block}h2{font-size:14pt;margin:0 0 1mm}.model,.task-row{break-inside:avoid}.model{font-size:8.6pt;line-height:1.25;margin:1mm 0;padding:1.2mm 2.5mm}.model svg{width:142mm}.model table{font-size:8.3pt}.model td,.model th{padding:.3mm 1.2mm}.tables{grid-template-columns:1fr 1fr;gap:2.5mm}.task-row{margin:1.2mm 0}.task-row p{font-size:9.4pt;margin:0;line-height:1.3}.task-row b{font-size:10.4pt}.write{height:6.3mm}p.paper{font-size:10pt;margin:1mm 0}}
 .quick{border-top:1px solid #c4cfd3;padding:.8rem 0}.quick p{margin:.3rem 0}.quick button{margin:.25rem .4rem .25rem 0}.quick [role=status]{color:#234e61;font-weight:650}.practice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:.2rem 1.4rem}</style><link rel="stylesheet" href="machining.css"></head>
 <body><main><header><a href="index.html">기계공작법·절삭가공 홈</a><p>기계공작법 · 집중 수업 7~8차시 · 학기 편성 13~17주</p><h1>공정 순서와 측정 위치 정하기</h1><p>가이드 블록 한 개를 어떤 순서로 깎고, 치수마다 어디서 언제 잴지 정하세요. 치수가 어긋난 가공품 #7의 기록을 계산으로 되짚고, 짝의 공정표에 빠진 기준과 점검 시점을 채워 가공·검사 공정표를 완성합니다.</p><p class="screen">기존 과목 홈의 「배우기」 가운데 「3-2-1 위치 결정」 「치공구 — 지그와 고정구」 「측정의 원칙과 오차」 「한계 게이지와 각종 게이지」 카드를 함께 쓰세요. 도면·검사표·작업 메모는 수업용 가상 자료입니다.</p><nav aria-label="수업 자료"><a href="#slides">설명 슬라이드</a><a href="#practice">주차별 연습</a><a href="#worksheet">인쇄 학습지</a><a href="#assignment">파일 과제</a></nav></header>
-<section id="slides"><h2>설명 슬라이드</h2><article class="slide"><small>13주 · 1차시</small><h3>치수가 시작되는 면을 먼저 찾는다</h3><p>공정 순서를 정하기 전에 도면의 치수선이 <b>어느 면에서 출발하는지</b> 봅니다. 여러 치수가 한 면에서 함께 출발하면, 그 면이 흔들릴 때 모든 위치가 함께 어긋납니다. 그래서 그 면을 기준면으로 삼아 먼저 깎습니다. 깎을 면은 평면·단·홈·구멍처럼 하나씩 나누어 적습니다.</p><p>시범: 받침판 도면에서 두 구멍의 위치 15와 65가 모두 왼쪽 면에서 출발하면, 왼쪽 면을 길이 방향 기준으로 정하고 구멍보다 먼저 깎습니다.</p><p><b>치수 하나만 오른쪽 면에서 출발한다면 무엇을 더 확인해야 할까요?</b></p></article>
-<article class="slide" hidden><small>13주 · 2차시</small><h3>가장 넓은 면부터, 3 - 2 - 1</h3><p>육면체는 가장 넓은 면을 <b>3점</b>으로, 긴 옆면을 <b>2점</b>으로, 남은 끝면을 <b>1점</b>으로 받치면 위치가 정해집니다. 첫 공정에는 아직 깎은 면이 없으므로 소재의 거친 면을 빌려 물리지만, 한 번 깎은 면이 생기면 그다음부터는 깎은 면을 받칩니다.</p><p>시범: 톱으로 자른 받침판 소재는 바닥으로 쓸 넓은 면을 먼저 깎고, 뒤집어 그 면을 받친 뒤 나머지 면을 차례로 깎습니다.</p><p><b>거친 소재 면을 공정마다 다시 기준으로 쓰면 치수는 어떻게 될까요?</b></p></article>
-<article class="slide" hidden><small>14주 · 1차시</small><h3>새로 생긴 면을 다음 공정에 넘겨도 될까</h3><p>공정이 끝날 때마다 새로 생긴 면에 세 가지를 묻습니다. <b>깎아서 평평한가, 물리거나 받칠 만큼 넓은가, 도면 치수가 그 면에서 출발하는가.</b> 세 가지가 맞으면 다음 공정의 기준으로 넘기고, 하나라도 아니면 완성할 면으로만 적습니다.</p><p>시범: 계단축은 양 끝면과 센터 구멍을 먼저 만듭니다. 그 뒤 바깥지름들은 모두 두 센터를 이은 같은 축을 기준으로 깎습니다.</p><p><b>깎아서 평평하지만 폭이 아주 좁은 면은 왜 받침 면으로 넘기기 어려울까요?</b></p></article>
-<article class="slide" hidden><small>15주 · 1차시</small><h3>어디서, 어느 방향으로, 언제 잴까</h3><p>치수마다 <b>출발 면, 재는 방향, 재는 시점</b>을 적습니다. 출발 면은 도면과 같게 하고, 측정기는 재는 면에 똑바로 맞춥니다. 다음 공정이 그 치수를 믿고 시작하거나, 나중에는 잴 수 없게 되는 치수는 공정 중에 잽니다. 나머지는 완성 뒤에 모아 잽니다.</p><p>시범: 받침판의 두께는 뒤이어 파는 카운터 보링 깊이의 출발점이 되므로 두께를 깎은 직후 바닥면에 수직으로 잽니다. H7처럼 공차가 아주 작은 구멍 지름은 캘리퍼스 대신 한계 게이지로 판정합니다.</p><p><b>완성 뒤에 한꺼번에 재면 왜 이미 늦은 치수가 있을까요?</b></p></article>
-<article class="slide" hidden><small>16주 · 1차시</small><h3>어긋난 치수들의 차이를 나란히 놓는다</h3><p>불량품의 실측값에서 도면값을 빼 <b>차이</b>를 적습니다. 여러 치수가 같은 크기만큼 어긋났다면, 따로따로 실수한 것보다 한 공정의 기준이 함께 움직였을 가능성을 먼저 봅니다. 그런 다음 작업 메모에서 그 치수들을 어느 면에서 쟀는지 찾아 계산으로 맞춰 봅니다.</p><p>시범: 받침판의 두 구멍이 15.5와 65.5로 나왔습니다. 둘 다 0.5만큼 컸고 구멍 사이 50은 맞으므로, 구멍 공정의 출발점이 0.5 어긋났는지부터 확인합니다.</p><p><b>첫 구멍 자리만 표시한 때에 쟀다면 무엇이 달라졌을까요?</b></p></article>
-<article class="slide" hidden><small>17주 · 1차시</small><h3>공정표의 빈칸 세 곳을 채운다</h3><p>공정표 한 줄에는 할 일만이 아니라 <b>기준면, 확인할 치수와 측정기, 확인 시점</b>이 있어야 합니다. 짝의 공정표를 도면과 한 줄씩 대조해 빈칸을 찾고, 왜 그 시점이어야 하는지 다음 공정과 연결해 고쳐 씁니다.</p><p>시범: 「두께 깎기 / 완성 뒤 확인」은 「두께 깎기 / 기준: 바닥면 / 두께 20 ±0.1, 캘리퍼스 / 카운터 보링 전에 확인」으로 고칩니다.</p><p><b>「꼼꼼히 확인」이라고만 쓴 칸에는 무엇이 빠져 있을까요?</b></p></article><div class="controls"><button id="prev" type="button">이전 장</button><output id="position" aria-live="polite"></output><button id="next" type="button">다음 장</button></div></section>
-<section id="practice"><h2>주차별 연습</h2><p>학습지와 다른 예로 한 문항씩 풀어 보세요. 한 번 고르면 풀이가 나옵니다.</p><div class="practice-grid"><div class="quick" data-correct="0" data-explanation="세 치수가 앞면에서 출발하므로 앞면을 먼저 깎아 두어야 세 위치를 같은 곳에서 잴 수 있습니다."><small>13주 · 기준 찾기</small><p><b>판의 홈 10, 구멍 30, 단 55 치수가 모두 앞면에서 출발한다. 이 세 가공보다 먼저 깎을 면은?</b></p><button type="button">앞면</button><button type="button">홈의 벽</button><p role="status"></p></div>
-<div class="quick" data-correct="1" data-explanation="가장 넓은 면을 세 점으로 받쳐야 흔들리지 않습니다. 긴 옆면은 2점, 남은 끝면은 1점입니다."><small>13주 · 3-2-1</small><p><b>육면체를 3-2-1로 받칠 때 3점으로 받치는 면은?</b></p><button type="button">가장 좁은 끝면</button><button type="button">가장 넓은 면</button><p role="status"></p></div>
-<div class="quick" data-correct="0" data-explanation="센터 구멍은 깎아서 만든 기준이고 여러 바깥지름이 같은 축을 쓰게 합니다. 거친 바깥면은 물릴 때마다 위치가 달라질 수 있습니다."><small>14주 · 기준 넘기기</small><p><b>계단축의 여러 바깥지름을 같은 축에 맞추려 한다. 다음 공정에 넘길 기준은?</b></p><button type="button">양 끝의 센터 구멍</button><button type="button">톱으로 자른 거친 바깥면</button><p role="status"></p></div>
-<div class="quick" data-correct="1" data-explanation="자리의 남은 두께는 판 두께에서 시작해 정해집니다. 자리를 파기 전에 두께를 재야 잘못을 고칠 수 있습니다."><small>15주 · 재는 시점</small><p><b>판 두께를 깎은 다음, 윗면에서 깊이 5인 자리를 판다. 바닥에서 자리까지 남는 두께도 중요하다. 판 두께는 언제 재야 하는가?</b></p><button type="button">자리를 판 뒤 완성 검사에서만</button><button type="button">두께를 깎은 직후, 자리를 파기 전</button><p role="status"></p></div>
-<div class="quick" data-correct="0" data-explanation="같은 크기로 함께 어긋나고 간격은 맞으므로 공통 출발점을 먼저 봅니다. 드릴 지름은 구멍의 위치가 아니라 크기와 관계있습니다."><small>16주 · 차이 읽기</small><p><b>세 구멍의 위치가 도면보다 모두 0.8 크고, 구멍 사이 간격은 맞다. 먼저 확인할 것은?</b></p><button type="button">세 구멍을 뚫을 때 쓴 출발 면과 그 값</button><button type="button">드릴 세 개의 지름</button><p role="status"></p></div>
-<div class="quick" data-correct="1" data-explanation="무엇으로 언제 확인하는지 있어야 다음 공정 전에 판단할 수 있습니다."><small>17주 · 공정표 보완</small><p><b>「홈 파기 / 기준: 왼쪽 면 / 홈 폭 8」에 더 필요한 것은?</b></p><button type="button">작업자의 각오</button><button type="button">측정기와 확인 시점</button><p role="status"></p></div></div></section>
+<section id="slides"><h2>설명 슬라이드</h2><article class="slide"><small>13주 · 1차시</small><h3>치수가 시작되는 면을 먼저 찾는다</h3><p>공정 순서를 정하기 전에 도면의 치수선이 <b>어느 면에서 출발하는지</b> 봅니다. 여러 치수가 한 면에서 함께 출발하면, 그 면이 흔들릴 때 모든 위치가 함께 어긋납니다. 그래서 그 면을 기준면으로 삼아 먼저 깎습니다. 깎을 면은 평면·단·홈·구멍처럼 하나씩 나누어 적습니다.</p><p>시범: 받침판 도면에서 두 구멍의 위치 15와 65가 모두 왼쪽 면에서 출발하면, 왼쪽 면을 길이 방향 기준으로 정하고 구멍보다 먼저 깎습니다.</p><p><b>치수 하나만 오른쪽 면에서 출발한다면 무엇을 더 확인해야 할까요?</b></p>
+<aside class="weekly-guide">
+<h4>13주 활동 · 공정 순서 초안</h4>
+<p>왼쪽·앞·바닥에서 출발하는 치수를 서로 다른 기호로 표시하세요. 다음 장에서 받치는 순서를 함께 봅니다.</p>
+<nav aria-label="13주 활동"><a href="handout/w13.html">13주 유인물</a><a href="handout/m3-plus.html">쉬운 단계와 심화</a><a href="#quick-13">13주 연습</a><a href="#worksheet">모듈 도면·기록표</a></nav>
+<p><a href="index.html?board=39" target="_blank" rel="noopener">전자칠판 39장 열기</a> · 수업 슬라이드 열기 → 📏 측정과 치공구 → 「지그와 고정구 · 3-2-1 위치 결정」</p>
+
+<div class="weekly-table"><p class="hd-cap">자료 13 · GB-1 가이드 블록 · SM45C 소재 104 × 64 × 34 mm. 화살표는 재는 방향을 뜻합니다.</p><table><thead><tr><th>방향</th><th>시작 → 끝</th><th>완성 치수(mm)</th></tr></thead><tbody><tr><th>높이</th><td>㉠ 바닥 → ㉣ 윗면 / 단 윗면</td><td>30 / 18</td></tr><tr><th>폭</th><td>㉡ 앞 → ㉤ 뒤 / 구멍 중심</td><td>60 / 30</td></tr><tr><th>길이</th><td>㉢ 왼쪽 → ㉥ 오른쪽</td><td>100</td></tr><tr><th>가로 위치</th><td>㉢ → 홈 왼쪽 / 단 벽</td><td>40 / 75</td></tr><tr><th>구멍 두 개</th><td>㉢ → 각 중심</td><td>20 / 64, 2-Ø10 H7</td></tr></tbody></table></div>
+<h4>4번 시범 · 한 받침판의 구멍 위치 15와 65가 모두 앞면에서 시작한다면?</h4>
+<div class="weekly-table"><table><thead><tr><th>살펴본 말·수</th><th>생각한 순서</th><th>쓴 답</th></tr></thead><tbody><tr><th>두 치수의 공통 출발점</th><td>구멍보다 앞면을 먼저 만든다</td><td>앞면 → 두 구멍</td></tr></tbody></table></div>
+<p><b>짝과 확인</b> 왼쪽 끝을 마지막에 깎으면 그 끝에서 잰 위치가 그대로일까요?</p>
+<p>유인물 5·6번을 따라 푼 뒤 <a href="#response-13">7번 → 과제 1번 13주 · 공정 순서 초안</a>에 기록하세요. 유인물을 모아 두세요.</p>
+</aside></article>
+<article class="slide" hidden><small>13주 · 2차시</small><h3>가장 넓은 면부터, 3 - 2 - 1</h3><p>육면체는 가장 넓은 면을 <b>3점</b>으로, 긴 옆면을 <b>2점</b>으로, 남은 끝면을 <b>1점</b>으로 받치면 위치가 정해집니다. 첫 공정에는 아직 깎은 면이 없으므로 소재의 거친 면을 빌려 물리지만, 한 번 깎은 면이 생기면 그다음부터는 깎은 면을 받칩니다.</p><p>시범: 톱으로 자른 받침판 소재는 바닥으로 쓸 넓은 면을 먼저 깎고, 뒤집어 그 면을 받친 뒤 나머지 면을 차례로 깎습니다.</p><p><b>거친 소재 면을 공정마다 다시 기준으로 쓰면 치수는 어떻게 될까요?</b></p><p class="weekly-guide"><a href="handout/w13.html">13주 유인물 6번 · 받침 점수 표시</a></p></article>
+<article class="slide" hidden><small>14주 · 1차시</small><h3>새로 생긴 면을 다음 공정에 넘겨도 될까</h3><p>공정이 끝날 때마다 새로 생긴 면에 세 가지를 묻습니다. <b>깎아서 평평한가, 물리거나 받칠 만큼 넓은가, 도면 치수가 그 면에서 출발하는가.</b> 세 가지가 맞으면 다음 공정의 기준으로 넘기고, 하나라도 아니면 완성할 면으로만 적습니다.</p><p>시범: 계단축은 양 끝면과 센터 구멍을 먼저 만듭니다. 그 뒤 바깥지름들은 모두 두 센터를 이은 같은 축을 기준으로 깎습니다.</p><p><b>깎아서 평평하지만 폭이 아주 좁은 면은 왜 받침 면으로 넘기기 어려울까요?</b></p>
+<aside class="weekly-guide">
+<h4>14주 활동 · 기준면 인계도</h4>
+<p>직전에 깎은 면과 도면의 출발점이 같은지 먼저 봅니다. 달라지는 방향마다 다음에 쓸 기준을 따로 고릅니다.</p>
+<nav aria-label="14주 활동"><a href="handout/w14.html">14주 유인물</a><a href="handout/m3-plus.html">쉬운 단계와 심화</a><a href="#quick-14">14주 연습</a><a href="#worksheet">모듈 도면·기록표</a></nav>
+<p><a href="index.html?board=39" target="_blank" rel="noopener">전자칠판 39장 열기</a> · 수업 슬라이드 열기 → 📏 측정과 치공구 → 「지그와 고정구 · 3-2-1 위치 결정」</p>
+
+<div class="weekly-table"><p class="hd-cap">자료 14 · GB-1 · 평평하고 넓으며 필요한 치수가 출발하는 면인지 점검한 뒤 다음 공정에 넘깁니다.</p><table><thead><tr><th>단계</th><th>새로 만든 면</th><th>다음에 필요한 위치</th></tr></thead><tbody><tr><th>가</th><td>㉠ 바닥</td><td>바닥에서 높이 30과 단 높이 18</td></tr><tr><th>나</th><td>㉡ 앞, ㉢ 왼쪽</td><td>앞에서 폭 60, 왼쪽에서 길이 100</td></tr><tr><th>다</th><td>㉣ 위, ㉤ 뒤, ㉥ 오른쪽</td><td>위에서 홈 깊이 8, 왼쪽에서 홈 위치 40</td></tr><tr><th>라</th><td>홈 벽과 바닥, 단 벽</td><td>구멍은 ㉢에서 20·64, ㉡에서 30</td></tr></tbody></table></div>
+<h4>4번 시범 · 다른 판의 폭이 앞면에서 시작하면 새로 깎은 뒤쪽을 바로 기준으로 바꿀까요?</h4>
+<div class="weekly-table"><table><thead><tr><th>살펴본 말·수</th><th>생각한 순서</th><th>쓴 답</th></tr></thead><tbody><tr><th>뒤쪽도 평평함</th><td>도면의 출발 면을 확인</td><td>앞면을 유지</td></tr></tbody></table></div>
+<p><b>짝과 확인</b> 새 면이라는 사실과 도면 치수가 그 면에서 출발한다는 사실은 어떻게 다를까요?</p>
+<p>유인물 5·6번을 따라 푼 뒤 <a href="#response-14">7번 → 과제 2번 14주 · 기준면 인계도</a>에 기록하세요. 유인물을 모아 두세요.</p>
+</aside></article>
+<article class="slide" hidden><small>15주 · 1차시</small><h3>어디서, 어느 방향으로, 언제 잴까</h3><p>치수마다 <b>출발 면, 재는 방향, 재는 시점</b>을 적습니다. 출발 면은 도면과 같게 하고, 측정기는 재는 면에 똑바로 맞춥니다. 다음 공정이 그 치수를 믿고 시작하거나, 나중에는 잴 수 없게 되는 치수는 공정 중에 잽니다. 나머지는 완성 뒤에 모아 잽니다.</p><p>시범: 받침판의 두께는 뒤이어 파는 카운터 보링 깊이의 출발점이 되므로 두께를 깎은 직후 바닥면에 수직으로 잽니다. H7처럼 공차가 아주 작은 구멍 지름은 캘리퍼스 대신 한계 게이지로 판정합니다.</p><p><b>완성 뒤에 한꺼번에 재면 왜 이미 늦은 치수가 있을까요?</b></p>
+<aside class="weekly-guide">
+<h4>15주 활동 · 측정 위치 목록</h4>
+<p>측정기 이름을 가린 뒤 길이와 작은 공차의 구멍 중 어디에서 합격 여부만 판정할지 나누세요.</p>
+<nav aria-label="15주 활동"><a href="handout/w15.html">15주 유인물</a><a href="handout/m3-plus.html">쉬운 단계와 심화</a><a href="#quick-15">15주 연습</a><a href="#worksheet">모듈 도면·기록표</a></nav>
+<p><a href="index.html?board=38" target="_blank" rel="noopener">전자칠판 38장 열기</a> · 수업 슬라이드 열기 → 📏 측정과 치공구 → 「한계 게이지와 각종 게이지」</p>
+
+<div class="weekly-table"><p class="hd-cap">자료 15 · GB-1 검사 준비 · 직선 치수 ±0.1, 구멍 지름은 별도로 H7을 적용합니다.</p><table><thead><tr><th>치수</th><th>도면에서 잴 곳</th><th>검사 도구 후보</th></tr></thead><tbody><tr><th>길이 100</th><td>㉢ 왼쪽 → ㉥ 오른쪽</td><td>캘리퍼스</td></tr><tr><th>홈 40 / 단 75</th><td>㉢ → 홈 왼쪽 / 단 벽</td><td>정반과 높이 게이지</td></tr><tr><th>단 높이 18</th><td>㉠ 바닥 → 단 윗면</td><td>정반과 높이 게이지</td></tr><tr><th>2-Ø10 H7</th><td>두 구멍 각각의 지름</td><td>통과·정지 한계 플러그 게이지</td></tr></tbody></table></div>
+<h4>4번 시범 · 다음 단계가 판 두께 20을 기준으로 깊이를 잡는다면?</h4>
+<div class="weekly-table"><table><thead><tr><th>살펴본 말·수</th><th>생각한 순서</th><th>쓴 답</th></tr></thead><tbody><tr><th>바닥에서 위로 20</th><td>다음 단계가 두께에 의존</td><td>두께 가공 직후 검사</td></tr></tbody></table></div>
+<p><b>짝과 확인</b> 통과 여부만 알면 실제 지름 숫자도 바로 기록할 수 있을까요?</p>
+<p>유인물 5·6번을 따라 푼 뒤 <a href="#response-15">7번 → 과제 3번 15주 · 측정 위치 목록</a>에 기록하세요. 유인물을 모아 두세요.</p>
+</aside></article>
+<article class="slide" hidden><small>16주 · 1차시</small><h3>어긋난 치수들의 차이를 나란히 놓는다</h3><p>불량품의 실측값에서 도면값을 빼 <b>차이</b>를 적습니다. 여러 치수가 같은 크기만큼 어긋났다면, 따로따로 실수한 것보다 한 공정의 기준이 함께 움직였을 가능성을 먼저 봅니다. 그런 다음 작업 메모에서 그 치수들을 어느 면에서 쟀는지 찾아 계산으로 맞춰 봅니다.</p><p>시범: 받침판의 두 구멍이 15.5와 65.5로 나왔습니다. 둘 다 0.5만큼 컸고 구멍 사이 50은 맞으므로, 구멍 공정의 출발점이 0.5 어긋났는지부터 확인합니다.</p><p><b>첫 구멍 자리만 표시한 때에 쟀다면 무엇이 달라졌을까요?</b></p>
+<aside class="weekly-guide">
+<h4>16주 활동 · 중간 검사 추가안</h4>
+<p>㉥의 실측 위치를 수직선의 오른쪽 끝에 놓습니다. 거기에서 60과 25를 각각 왼쪽으로 움직여 보세요.</p>
+<nav aria-label="16주 활동"><a href="handout/w16.html">16주 유인물</a><a href="handout/m3-plus.html">쉬운 단계와 심화</a><a href="#quick-16">16주 연습</a><a href="#worksheet">모듈 도면·기록표</a></nav>
+<p><a href="index.html?board=37" target="_blank" rel="noopener">전자칠판 37장 열기</a> · 수업 슬라이드 열기 → 📏 측정과 치공구 → 「측정의 원칙과 오차」</p>
+
+<div class="weekly-table"><p class="hd-cap">자료 16 · GB-1 가공품 #7 · 단위 mm, 허용차 ±0.1. 길이를 확인한 칸이 비어 있습니다.</p><table><thead><tr><th>검사 항목</th><th>도면</th><th>실측</th><th>작업 메모</th></tr></thead><tbody><tr><th>전체 길이</th><td>100</td><td>102.3</td><td>㉥ 가공 후 기록 없음</td></tr><tr><th>㉢ → 홈 왼쪽</th><td>40</td><td>42.3</td><td>㉥에서 60을 뺌</td></tr><tr><th>㉢ → 단 벽</th><td>75</td><td>77.3</td><td>㉥에서 25를 뺌</td></tr><tr><th>㉢ → 구멍 중심</th><td>20 / 64</td><td>20.0 / 64.0</td><td>㉢에서 직접 잼</td></tr><tr><th>폭 / 높이</th><td>60 / 30</td><td>60.0 / 30.0</td><td>㉡ / ㉠에서 잼</td></tr></tbody></table></div>
+<h4>4번 시범 · 다른 판에서 길이 81.0, 오른쪽부터 30이라면 왼쪽부터는?</h4>
+<div class="weekly-table"><table><thead><tr><th>살펴본 말·수</th><th>생각한 순서</th><th>쓴 답</th></tr></thead><tbody><tr><th>양 끝 거리 81.0</th><td>81.0 − 30</td><td>51.0 mm</td></tr></tbody></table></div>
+<p><b>짝과 확인</b> 실측이 모두 큰 것과 같은 양만큼 큰 것은 의미가 어떻게 다른가요?</p>
+<p>유인물 5·6번을 따라 푼 뒤 <a href="#response-16">7번 → 과제 4번 16주 · 중간 검사 추가안</a>에 기록하세요. 유인물을 모아 두세요.</p>
+</aside></article>
+<article class="slide" hidden><small>17주 · 1차시</small><h3>공정표의 빈칸 세 곳을 채운다</h3><p>공정표 한 줄에는 할 일만이 아니라 <b>기준면, 확인할 치수와 측정기, 확인 시점</b>이 있어야 합니다. 짝의 공정표를 도면과 한 줄씩 대조해 빈칸을 찾고, 왜 그 시점이어야 하는지 다음 공정과 연결해 고쳐 씁니다.</p><p>시범: 「두께 깎기 / 완성 뒤 확인」은 「두께 깎기 / 기준: 바닥면 / 두께 20 ±0.1, 캘리퍼스 / 카운터 보링 전에 확인」으로 고칩니다.</p><p><b>「꼼꼼히 확인」이라고만 쓴 칸에는 무엇이 빠져 있을까요?</b></p>
+<aside class="weekly-guide">
+<h4>17주 활동 · 가공·검사 공정표</h4>
+<p>짝의 세 줄에서 기준, 측정기, 검사 시점이 있는지 하나씩 체크하세요. 다음 사람이 실제로 잴 수 있는 공정표를 만듭니다.</p>
+<nav aria-label="17주 활동"><a href="handout/w17.html">17주 유인물</a><a href="handout/m3-plus.html">쉬운 단계와 심화</a><a href="#quick-17">17주 연습</a><a href="#worksheet">모듈 도면·기록표</a></nav>
+<p><a href="index.html?board=38" target="_blank" rel="noopener">전자칠판 38장 열기</a> · 수업 슬라이드 열기 → 📏 측정과 치공구 → 「한계 게이지와 각종 게이지」</p>
+
+<div class="weekly-table"><p class="hd-cap">자료 17 · GB-1 짝 공정표 · ㉢ 왼쪽, ㉥ 오른쪽, ㉡ 앞, ㉠ 바닥. 도면의 길이 단위는 mm입니다.</p><table><thead><tr><th>작업</th><th>짝의 기준·검사</th><th>도면에서 요구한 값</th></tr></thead><tbody><tr><th>㉮ ㉥ 끝면</th><td>㉢에서 시작, 검사칸 비어 있음</td><td>전체 길이 100 ±0.1</td></tr><tr><th>㉯ 홈과 단</th><td>기준칸 비어 있음, 완성 뒤 한꺼번에 검사</td><td>㉢에서 40·75, ㉠에서 18</td></tr><tr><th>㉰ 구멍 두 개</th><td>㉡·㉢, 지름은 캘리퍼스</td><td>2-Ø10 H7</td></tr><tr><th>도구함</th><td>캘리퍼스 / 높이 게이지 / 한계 플러그 게이지</td><td>용도별로 고르기</td></tr></tbody></table></div>
+<h4>4번 시범 · 다른 공정표에 ‘두께 20, 나중에 확인’만 있다면?</h4>
+<div class="weekly-table"><table><thead><tr><th>살펴본 말·수</th><th>생각한 순서</th><th>쓴 답</th></tr></thead><tbody><tr><th>다음 공정이 두께를 사용</th><td>기준·도구·시점 보완</td><td>바닥에서 캘리퍼스로 다음 공정 전 확인</td></tr></tbody></table></div>
+<p><b>짝과 확인</b> 이 기록만 보고 다음 사람이 어디에 측정기를 댈지 알 수 있나요?</p>
+<p>유인물 5·6번을 따라 푼 뒤 <a href="#response-17">7번 → 과제 5번 17주 · 가공·검사 공정표</a>에 기록하세요. 기록을 모아 답안 파일을 제출하세요.</p>
+</aside></article><div class="controls"><button id="prev" type="button">이전 장</button><output id="position" aria-live="polite"></output><button id="next" type="button">다음 장</button></div></section>
+<section id="practice"><h2>주차별 연습</h2><p>학습지와 다른 예로 한 문항씩 풀어 보세요. 한 번 고르면 풀이가 나옵니다.</p><div class="practice-grid"><div id="quick-13" class="quick" data-correct="0" data-explanation="세 치수가 앞면에서 출발하므로 앞면을 먼저 깎아 두어야 세 위치를 같은 곳에서 잴 수 있습니다."><small>13주 · 기준 찾기</small><p><b>판의 홈 10, 구멍 30, 단 55 치수가 모두 앞면에서 출발한다. 이 세 가공보다 먼저 깎을 면은?</b></p><button type="button">앞면</button><button type="button">홈의 벽</button><p role="status"></p></div>
+<div id="quick-13-2" class="quick" data-correct="1" data-explanation="가장 넓은 면을 세 점으로 받쳐야 흔들리지 않습니다. 긴 옆면은 2점, 남은 끝면은 1점입니다."><small>13주 · 3-2-1</small><p><b>육면체를 3-2-1로 받칠 때 3점으로 받치는 면은?</b></p><button type="button">가장 좁은 끝면</button><button type="button">가장 넓은 면</button><p role="status"></p></div>
+<div id="quick-14" class="quick" data-correct="0" data-explanation="센터 구멍은 깎아서 만든 기준이고 여러 바깥지름이 같은 축을 쓰게 합니다. 거친 바깥면은 물릴 때마다 위치가 달라질 수 있습니다."><small>14주 · 기준 넘기기</small><p><b>계단축의 여러 바깥지름을 같은 축에 맞추려 한다. 다음 공정에 넘길 기준은?</b></p><button type="button">양 끝의 센터 구멍</button><button type="button">톱으로 자른 거친 바깥면</button><p role="status"></p></div>
+<div id="quick-15" class="quick" data-correct="1" data-explanation="자리의 남은 두께는 판 두께에서 시작해 정해집니다. 자리를 파기 전에 두께를 재야 잘못을 고칠 수 있습니다."><small>15주 · 재는 시점</small><p><b>판 두께를 깎은 다음, 윗면에서 깊이 5인 자리를 판다. 바닥에서 자리까지 남는 두께도 중요하다. 판 두께는 언제 재야 하는가?</b></p><button type="button">자리를 판 뒤 완성 검사에서만</button><button type="button">두께를 깎은 직후, 자리를 파기 전</button><p role="status"></p></div>
+<div id="quick-16" class="quick" data-correct="0" data-explanation="같은 크기로 함께 어긋나고 간격은 맞으므로 공통 출발점을 먼저 봅니다. 드릴 지름은 구멍의 위치가 아니라 크기와 관계있습니다."><small>16주 · 차이 읽기</small><p><b>세 구멍의 위치가 도면보다 모두 0.8 크고, 구멍 사이 간격은 맞다. 먼저 확인할 것은?</b></p><button type="button">세 구멍을 뚫을 때 쓴 출발 면과 그 값</button><button type="button">드릴 세 개의 지름</button><p role="status"></p></div>
+<div id="quick-17" class="quick" data-correct="1" data-explanation="무엇으로 언제 확인하는지 있어야 다음 공정 전에 판단할 수 있습니다."><small>17주 · 공정표 보완</small><p><b>「홈 파기 / 기준: 왼쪽 면 / 홈 폭 8」에 더 필요한 것은?</b></p><button type="button">작업자의 각오</button><button type="button">측정기와 확인 시점</button><p role="status"></p></div></div></section>
 <section id="worksheet"><h2>가공·검사 공정표 학습지</h2><p class="paper">기계공작법 7~8차시 · 13~17주　반 ______　번호 ______　이름 ____________</p><div class="model"><p><b>가이드 블록 GB-1</b>　SM45C · 톱으로 자른 소재 104×64×34 · 길이 단위 mm · 공차를 따로 적지 않은 치수는 ±0.1 · ㉣은 윗면</p>
 <p class="screen">좁은 화면에서는 도면을 옆으로 밀어 보세요.</p><div class="drawing" tabindex="0" role="group" aria-label="GB-1 도면"><svg viewBox="0 0 640 376" role="img" aria-labelledby="gtitle gdesc"><title id="gtitle">가이드 블록 GB-1 도면과 입체 그림</title><desc id="gdesc">완성 크기 길이 100, 폭 60, 높이 30. 길이 치수 20·64(구멍 중심), 40(홈 왼쪽 벽), 75(단의 벽), 100은 모두 왼쪽 끝면 ㉢에서 시작한다. 구멍 중심의 폭 방향 치수 30과 폭 60은 앞면 ㉡에서, 높이 30과 단 높이 18은 바닥면 ㉠에서 시작한다. 홈은 폭 12, 깊이 8이고 구멍은 관통한 2-Ø10 H7이다. 입체 그림에 바닥 ㉠, 앞 ㉡, 왼쪽 끝 ㉢, 윗면 ㉣, 뒤 ㉤, 오른쪽 끝 ㉥을 표시했다.</desc><path d="M66.0 46.0H336.0V208.0H66.0ZM174.0 46.0V208.0M206.4 46.0V208.0M268.5 46.0V208.0" fill="none" stroke="#1d4350" stroke-width="2"/>
 <path d="M66.0 319.0H336.0V270.4H268.5V238.0H206.4V259.6H174.0V238.0H66.0Z" fill="none" stroke="#1d4350" stroke-width="2"/>
@@ -79,11 +139,11 @@
 <div class="task-row"><b>17주 · 가공·검사 공정표</b><p>짝 공정표 세 줄에서 빠지거나 알맞지 않은 기준·측정기·점검 시점을 도면 근거로 고쳐 쓰세요.</p><div class="write"></div><div class="write"></div><div class="write"></div></div>
 <button id="print" type="button">빈 학습지 A4 인쇄</button></section>
 <section id="assignment"><h2>개인 파일 과제 · 가공·검사 공정표</h2><a href="#worksheet">가이드 블록 도면과 #7 기록 다시 보기</a><form id="answer" data-tool="processcheck" data-task="기계공작법 7~8차시 · 공정 순서와 측정 위치 정하기"><div class="identity"><label>반<input name="cls" maxlength="40" required></label><label>번호<input name="num" maxlength="20" required></label><label>이름<input name="student" maxlength="40" required></label></div>
-<label>13주 · 공정 순서 초안<textarea name="part1" placeholder="기준면 세 곳과 근거, 가공 순서를 번호로 쓰세요." maxlength="700" required></textarea></label>
-<label>14주 · 기준면 인계도<textarea name="part2" placeholder="새로 생긴 면마다 넘김/넘기지 않음과 까닭을 쓰세요." maxlength="700" required></textarea></label>
-<label>15주 · 측정 위치 목록<textarea name="part3" placeholder="치수 · 출발 면과 방향 · 측정기 · 공정 중/완성 뒤 순서로 쓰세요." maxlength="800" required></textarea></label>
-<label>16주 · 중간 검사 추가안<textarea name="part4" placeholder="어긋난 치수와 차이, 계산, 확인했어야 할 단계와 치수를 쓰세요." maxlength="800" required></textarea></label>
-<label>17주 · 가공·검사 공정표<textarea name="part5" placeholder="㉮·㉯·㉰ 줄을 기준면 · 확인 치수와 측정기 · 시점이 있는 문장으로 고쳐 쓰세요." maxlength="900" required></textarea></label><button class="primary" type="submit">답안 파일 내려받기</button><p role="status" id="status"></p><p>내려받은 파일을 선생님이 안내한 곳에 제출하세요.</p></form></section><nav class="module-nav screen" aria-label="과목 안 이동"><a href="index.html">← 기계공작법·절삭가공 홈(배우기·게임)</a> <a href="chip-wear.html">← 4~6차시 · 칩과 공구 마모로 절삭 상태 읽기</a></nav></main><script>'use strict';
+<p class="answer-note" id="response-13"><a href="handout/w13.html">13주 유인물 7번</a> → 과제 1번</p><label>13주 · 공정 순서 초안<textarea name="part1" placeholder="기준면 세 곳과 근거, 가공 순서를 번호로 쓰세요." maxlength="700" required></textarea></label>
+<p class="answer-note" id="response-14"><a href="handout/w14.html">14주 유인물 7번</a> → 과제 2번</p><label>14주 · 기준면 인계도<textarea name="part2" placeholder="새로 생긴 면마다 넘김/넘기지 않음과 까닭을 쓰세요." maxlength="700" required></textarea></label>
+<p class="answer-note" id="response-15"><a href="handout/w15.html">15주 유인물 7번</a> → 과제 3번</p><label>15주 · 측정 위치 목록<textarea name="part3" placeholder="치수 · 출발 면과 방향 · 측정기 · 공정 중/완성 뒤 순서로 쓰세요." maxlength="800" required></textarea></label>
+<p class="answer-note" id="response-16"><a href="handout/w16.html">16주 유인물 7번</a> → 과제 4번</p><label>16주 · 중간 검사 추가안<textarea name="part4" placeholder="어긋난 치수와 차이, 계산, 확인했어야 할 단계와 치수를 쓰세요." maxlength="800" required></textarea></label>
+<p class="answer-note" id="response-17"><a href="handout/w17.html">17주 유인물 7번</a> → 과제 5번</p><label>17주 · 가공·검사 공정표<textarea name="part5" placeholder="㉮·㉯·㉰ 줄을 기준면 · 확인 치수와 측정기 · 시점이 있는 문장으로 고쳐 쓰세요." maxlength="900" required></textarea></label><button class="primary" type="submit">답안 파일 내려받기</button><p role="status" id="status"></p><p>내려받은 파일을 선생님이 안내한 곳에 제출하세요.</p></form></section><nav class="module-nav screen" aria-label="과목 안 이동"><a href="index.html">← 기계공작법·절삭가공 홈(배우기·게임)</a> <a href="chip-wear.html">← 4~6차시 · 칩과 공구 마모로 절삭 상태 읽기</a></nav></main><script>'use strict';
 const slides = Array.from(document.querySelectorAll('.slide'));
 const prev = document.querySelector('#prev');
 const next = document.querySelector('#next');
@@ -98,7 +158,9 @@ function showSlide(index) {
 }
 prev.addEventListener('click', () => showSlide(current - 1));
 next.addEventListener('click', () => showSlide(current + 1));
-showSlide(0);
+const chosenWeek = Number(new URLSearchParams(location.search).get('w'));
+const startAt = slides.findIndex(s => parseInt(s.querySelector('small').textContent,10) === chosenWeek);
+showSlide(Math.max(0,startAt));
 
 document.querySelectorAll('.quick').forEach(card => {
   const choices = card.querySelectorAll('button');
@@ -143,4 +205,5 @@ form.addEventListener('submit', event => {
   document.querySelector('#status').textContent = '답안 파일을 내려받았습니다. 선생님이 안내한 곳에 제출하세요.';
 });</script>
 <script src="https://hongyul67-cpu.github.io/links/answer-submit.js" defer></script>
+<script src="https://hongyul67-cpu.github.io/links/lesson-nav.js" defer></script>
 </body></html>

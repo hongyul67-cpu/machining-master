@@ -2,18 +2,97 @@
 @page{size:A4 portrait;margin:11mm}@media print{body,main,#worksheet{background:white;color:black;padding:0;margin:0;border:none;max-width:none}main>*:not(#worksheet),#worksheet button,.screen{display:none!important}.paper{display:block}h2{font-size:14pt;margin:0 0 1mm}.model,.task-row{break-inside:avoid}.model{font-size:8.6pt;line-height:1.25;margin:1mm 0;padding:1.2mm 2.5mm}.model svg{width:150mm}.model table{font-size:8.3pt}.model td,.model th{padding:.3mm 1.2mm}.tables{grid-template-columns:1fr 1fr;gap:2.5mm}.task-row{margin:1.2mm 0}.task-row p{font-size:9.4pt;margin:0;line-height:1.3}.task-row b{font-size:10.4pt}.write{height:6mm}p.paper{font-size:10pt;margin:1mm 0}}
 .quick{border-top:1px solid #c4cfd3;padding:.8rem 0}.quick p{margin:.3rem 0}.quick button{margin:.25rem .4rem .25rem 0}.quick [role=status]{color:#234e61;font-weight:650}.practice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:.2rem 1.4rem}</style><link rel="stylesheet" href="machining.css"></head>
 <body><main><header><a href="index.html">기계공작법·절삭가공 홈</a><p>기계공작법 · 집중 수업 1~3차시 · 학기 편성 1~6주</p><h1>부품 형상에 맞는 가공법 고르기</h1><p>부품도에서 평면·원통면·구멍을 찾고, 그 면을 만들 때 공작물과 공구가 어떻게 움직여야 하는지 그려 보세요. 생산 수량·표면 요구·공구 접근 방향까지 따져 두 가공 후보 가운데 하나를 근거와 함께 고릅니다.</p><p class="screen">기존 과목 홈의 「배우기」 가운데 「기계공작법 — 칩이 나오는가로 갈린다」 「공작기계의 분류와 기본 운동 셋」 「드릴링 머신으로 하는 일곱 가지」 카드를 함께 쓰세요. 학습지의 부품은 수업용 가상 부품입니다.</p><nav aria-label="수업 자료"><a href="#slides">설명 슬라이드</a><a href="#practice">주차별 연습</a><a href="#worksheet">인쇄 학습지</a><a href="#assignment">파일 과제</a></nav></header>
-<section id="slides"><h2>설명 슬라이드</h2><article class="slide"><small>1주 · 1차시</small><h3>면의 모양이 움직임을 정한다</h3><p>부품의 면은 크게 <b>평면</b>, 축 둘레처럼 둥근 <b>원통면</b>, 안으로 파인 <b>구멍</b>으로 나눌 수 있습니다. 원통면은 공작물이 돌고 공구가 축 방향으로 지나가야 생기고, 평면은 공구나 공작물이 직선으로 지나가야 생깁니다. 구멍은 회전하는 공구가 축 방향으로 들어가야 생깁니다.</p><p>시범: V벨트 풀리의 바깥 둘레는 원통면이라 공작물을 돌리며 바이트를 축 방향으로 보내고, 가운데 축 구멍은 드릴로 뚫은 뒤 보링으로 넓힙니다.</p><p><b>원통면 위에 파인 홈은 어느 종류로 나눠야 할까요?</b></p></article>
-<article class="slide" hidden><small>2주 · 1차시</small><h3>기본 운동 셋 — 무엇이 돌고 무엇이 나아가나</h3><p>공작기계의 기본 운동은 <b>절삭 운동</b>(칩을 깎아 내는 주된 운동), <b>이송 운동</b>(깎을 자리를 옮겨 주는 운동), <b>위치 조정 운동</b>(깎기 전 자리 잡기) 셋입니다. 기계마다 절삭 운동을 공작물이 하는지 공구가 하는지가 다릅니다.</p><p>시범: 평면 연삭에서는 숫돌이 회전해 절삭 운동을 하고, 공작물을 올린 테이블이 좌우로 왕복하며 이송 운동을 합니다.</p><p><b>선삭과 밀링에서 절삭 운동을 하는 쪽은 각각 어디일까요?</b></p></article>
-<article class="slide" hidden><small>3주 · 1차시</small><h3>칩이 나오는가 — 그리고 몇 개를 만드는가</h3><p>칩을 내며 깎는 <b>절삭가공</b>과, 녹여 붓는 <b>주조</b>, 눌러 모양을 바꾸는 <b>소성가공</b>(단조·압연·프레스)은 칩이 나오는지로 나뉩니다. 주조는 속이 빈 복잡한 모양을 한 번에 만들고, 소성가공은 조직이 치밀해져 강하며 같은 모양을 빨리 찍어 냅니다. 둘 다 모형·금형을 먼저 만들어야 하므로 수량이 많을수록 유리합니다. 절삭은 금형 없이 정밀하게 만들 수 있어 적은 수량과 마지막 다듬질에 알맞습니다.</p><p>시범: 맨홀 뚜껑처럼 크고 무늬가 있는 부품을 수천 개 만들 때는 주조로 모양을 만들고, 맞닿는 테두리만 깎습니다.</p><p><b>같은 부품을 3개만 만들 때도 금형부터 만드는 것이 좋을까요?</b></p></article>
-<article class="slide" hidden><small>4주 · 1차시</small><h3>표면 요구를 찾고 거친 가공과 다듬질을 나누기</h3><p>도면의 표면 거칠기 값 <b>Ra</b>는 표면 높낮이의 평균 크기(µm)로, 값이 <b>작을수록 매끄러운</b> 면입니다. 다른 부품과 끼워지거나 미끄러지는 면은 작은 Ra가 요구됩니다. 먼저 거친 가공(황삭)으로 대부분을 깎고, 요구가 까다로운 면만 다듬질(정삭)·연삭으로 마무리한 뒤 측정해 확인합니다.</p><p>시범: 공작기계 테이블의 미끄럼 안내면은 Ra 값이 작게 지시되어 있으므로, 밀링으로 거칠게 깎은 뒤 연삭하고 다듬질 뒤에 거칠기를 다시 잽니다.</p><p><b>Ra 값이 큰 면까지 모두 연삭하면 무엇이 손해일까요?</b></p></article>
-<article class="slide" hidden><small>5주 · 2차시</small><h3>공구가 어느 쪽에서 들어가나</h3><p>공구는 한 번 고정한 자세에서 정해진 방향으로만 접근합니다. 수직 밀링이나 드릴링 머신은 위에서, 선반의 바이트는 축의 옆(지름 방향)과 끝면 쪽에서 들어갑니다. 옆면에 난 구멍이나 아래쪽에 숨은 면처럼 그 방향에서 닿지 않는 곳은 공작물을 <b>돌려 물리거나</b> 다른 기계를 써야 하며, 이때 기준이 되는 면도 바뀝니다.</p><p>시범: 상자 모양 부품 안쪽 바닥의 모서리는 위에서 들어간 엔드밀의 반지름만큼 둥글게 남습니다. 날카로운 모서리가 필요하면 다른 가공법을 검토합니다.</p><p><b>돌려 물릴 때마다 생길 수 있는 문제는 무엇일까요?</b></p></article>
-<article class="slide" hidden><small>6주 · 2차시</small><h3>두 후보를 형상과 검사 항목으로 비교하기</h3><p>가공 후보를 고를 때는 ① 그 방법으로 형상을 만들 수 있는가, ② 도면의 치수 공차와 표면 거칠기를 만족하는가, ③ 무엇으로 어떻게 검사하는가, ④ 수량과 시간은 어떤가를 같은 표에 나란히 적습니다. 선정 이유를 쓴 뒤, 판단에 모자란 정보(수량·재료 경도·공차 값 등)를 따로 적습니다.</p><p>시범: 구멍 Ø10 H7에서 후보 A 「드릴로만 뚫기」와 후보 B 「드릴로 뚫고 리머로 다듬기」를 비교하면, H7 공차는 리밍이 맞추기 쉽고 한계 게이지로 통과·정지를 검사할 수 있어 B를 고릅니다.</p><p><b>검사 방법을 정하지 않고 가공법만 고르면 어떤 문제가 생길까요?</b></p></article><div class="controls"><button id="prev" type="button">이전 장</button><output id="position" aria-live="polite"></output><button id="next" type="button">다음 장</button></div></section>
-<section id="practice"><h2>주차별 연습</h2><p>학습지 부품과 다른 예로 한 문항씩 풀어 보세요. 한 번 고르면 풀이가 나옵니다.</p><div class="practice-grid"><div class="quick" data-correct="1" data-explanation="원판 모양 기어 소재의 바깥 둘레는 축을 중심으로 둥근 면이므로 원통면입니다. 양 옆의 납작한 면이 평면입니다."><small>1주 · 면 나누기</small><p><b>원판 모양 기어 소재(블랭크)의 바깥 둘레 면은?</b></p><button type="button">평면</button><button type="button">원통면</button><p role="status"></p></div>
-<div class="quick" data-correct="0" data-explanation="드릴링 머신은 드릴(공구)이 회전해 절삭 운동을 하고, 축 방향으로 내려가며 이송합니다. 공작물은 바이스에 고정되어 있습니다."><small>2주 · 상대 운동</small><p><b>드릴링 머신으로 구멍을 뚫을 때 회전하는 쪽은?</b></p><button type="button">공구(드릴)</button><button type="button">공작물</button><p role="status"></p></div>
-<div class="quick" data-correct="0" data-explanation="프레스는 판을 눌러 모양을 바꾸는 소성가공이라 칩이 나오지 않습니다. 밀링은 칩을 내는 절삭가공입니다."><small>3주 · 제작 방식</small><p><b>칩이 나오지 않는 가공은?</b></p><button type="button">프레스 굽힘</button><button type="button">엔드밀 홈 가공</button><p role="status"></p></div>
-<div class="quick" data-correct="1" data-explanation="Ra는 표면 높낮이의 평균 크기라서 값이 작을수록 매끄럽습니다. Ra 0.4가 Ra 6.3보다 훨씬 고운 면입니다."><small>4주 · 표면 요구</small><p><b>Ra 6.3과 Ra 0.4 가운데 더 매끄러운 면을 요구하는 것은?</b></p><button type="button">Ra 6.3</button><button type="button">Ra 0.4</button><p role="status"></p></div>
-<div class="quick" data-correct="1" data-explanation="수직 밀링의 엔드밀은 위에서 들어가므로 윗면에서 보이지 않는 아랫면 홈에는 닿지 않습니다. 공작물을 뒤집어 다시 물려야 합니다."><small>5주 · 접근 방향</small><p><b>수직 밀링에 고정한 판의 아랫면에 홈이 있다. 위에서 들어가는 엔드밀로 그대로 깎을 수 있는가?</b></p><button type="button">그대로 깎을 수 있다</button><button type="button">뒤집어 다시 물려야 한다</button><p role="status"></p></div>
-<div class="quick" data-correct="0" data-explanation="후보는 먼저 도면 요구(치수 공차·표면 거칠기)를 만족하는지와 그것을 무엇으로 검사할지로 비교합니다. 기계 가격은 그다음입니다."><small>6주 · 선정 기준</small><p><b>두 가공 후보를 비교할 때 가장 먼저 대조할 것은?</b></p><button type="button">도면의 공차·거칠기를 만족하고 검사할 수 있는가</button><button type="button">어느 기계가 더 비싼가</button><p role="status"></p></div></div></section>
+<section id="slides"><h2>설명 슬라이드</h2><article class="slide"><small>1주 · 1차시</small><h3>면의 모양이 움직임을 정한다</h3><p>부품의 면은 크게 <b>평면</b>, 축 둘레처럼 둥근 <b>원통면</b>, 안으로 파인 <b>구멍</b>으로 나눌 수 있습니다. 원통면은 공작물이 돌고 공구가 축 방향으로 지나가야 생기고, 평면은 공구나 공작물이 직선으로 지나가야 생깁니다. 구멍은 회전하는 공구가 축 방향으로 들어가야 생깁니다.</p><p>시범: V벨트 풀리의 바깥 둘레는 원통면이라 공작물을 돌리며 바이트를 축 방향으로 보내고, 가운데 축 구멍은 드릴로 뚫은 뒤 보링으로 넓힙니다.</p><p><b>원통면 위에 파인 홈은 어느 종류로 나눠야 할까요?</b></p>
+<aside class="weekly-guide">
+<h4>1주 활동 · 가공 면 분류도</h4>
+<p>롤러 축과 블록 도면에서 ①·③을 짚으세요. 축 위의 평평한 부분을 찾아 ②와 다른 표시를 합니다.</p>
+<nav aria-label="1주 활동"><a href="handout/w01.html">1주 유인물</a><a href="handout/m1-plus.html">쉬운 단계와 심화</a><a href="#quick-1">1주 연습</a><a href="#worksheet">모듈 도면·기록표</a></nav>
+<p><a href="index.html?board=3" target="_blank" rel="noopener">전자칠판 3장 열기</a> · 수업 슬라이드 열기 → 📐 절삭의 원리 → 「공작기계의 분류와 기본 운동 셋」</p>
+
+<div class="weekly-table"><p class="hd-cap">자료 1 · 롤러 축과 받침 블록 · 단위 mm. 홈은 평평한 바닥, 끝면은 평면으로 봅니다.</p><table><thead><tr><th>부품</th><th>번호와 모양</th><th>치수·위치</th></tr></thead><tbody><tr><th>축</th><td>① 굵은 둘레 / ② 가는 둘레</td><td>Ø30 / Ø20</td></tr><tr><th>축</th><td>③ 키홈 바닥 / ④ 양 끝면</td><td>폭 6 / 전체 길이 110</td></tr><tr><th>축</th><td>⑤ 양 끝의 센터 구멍</td><td>끝면 가운데</td></tr><tr><th>블록</th><td>⑥ 위 / ⑦ 아래</td><td>각각 100 × 60</td></tr><tr><th>블록</th><td>⑧ 네 구멍 / ⑨ 앞면 구멍</td><td>Ø11 관통 / Ø8 깊이 30</td></tr></tbody></table></div>
+<h4>4번 시범 · 풀리 바깥 둘레를 길이 방향으로 깎는다면?</h4>
+<div class="weekly-table"><table><thead><tr><th>살펴본 말·수</th><th>생각한 순서</th><th>쓴 답</th></tr></thead><tbody><tr><th>둥근 겉면</th><td>공작물을 돌려 바이트를 축과 나란히 보낸다</td><td>원통면 선삭</td></tr></tbody></table></div>
+<p><b>짝과 확인</b> 같은 축 위에 있는 면이 모두 둥글까요? ③의 바닥을 손가락으로 따라가 보세요.</p>
+<p>유인물 5·6번을 따라 푼 뒤 <a href="#response-1">7번 → 과제 1번 1주 · 가공 면 분류도</a>에 기록하세요. 유인물을 모아 두세요.</p>
+</aside></article>
+<article class="slide" hidden><small>2주 · 1차시</small><h3>기본 운동 셋 — 무엇이 돌고 무엇이 나아가나</h3><p>공작기계의 기본 운동은 <b>절삭 운동</b>(칩을 깎아 내는 주된 운동), <b>이송 운동</b>(깎을 자리를 옮겨 주는 운동), <b>위치 조정 운동</b>(깎기 전 자리 잡기) 셋입니다. 기계마다 절삭 운동을 공작물이 하는지 공구가 하는지가 다릅니다.</p><p>시범: 평면 연삭에서는 숫돌이 회전해 절삭 운동을 하고, 공작물을 올린 테이블이 좌우로 왕복하며 이송 운동을 합니다.</p><p><b>선삭과 밀링에서 절삭 운동을 하는 쪽은 각각 어디일까요?</b></p>
+<aside class="weekly-guide">
+<h4>2주 활동 · 상대 운동 비교표</h4>
+<p>선삭하는 축과 밀링하는 커터를 나란히 보세요. 회전 표시를 먼저 하고 1분 동안 둘레가 지난 거리를 m로 환산합니다.</p>
+<nav aria-label="2주 활동"><a href="handout/w02.html">2주 유인물</a><a href="handout/m1-plus.html">쉬운 단계와 심화</a><a href="#quick-2">2주 연습</a><a href="#worksheet">모듈 도면·기록표</a></nav>
+<p><a href="index.html?board=5" target="_blank" rel="noopener">전자칠판 5장 열기</a> · 수업 슬라이드 열기 → 📐 절삭의 원리 → 「절삭 속도와 회전수 — 식 두 개」</p>
+<div class="demo-view" aria-label="상대 운동 시연">
+<h4>선삭과 밀링 · 먼저 회전 표시를 찾아보세요</h4>
+<svg viewBox="0 0 640 166" role="img" aria-label="왼쪽은 축이 회전하고 바이트가 오른쪽으로 움직이는 선삭, 오른쪽은 커터가 회전하고 테이블이 오른쪽으로 이동하는 밀링. 회전부는 끝면, 이송은 옆에서 본 방향을 표시한 개념도.">
+<g fill="#e4edf2" stroke="#164362" stroke-width="3"><circle cx="145" cy="69" r="42"/><circle cx="475" cy="69" r="42"/><circle cx="475" cy="69" r="11"/></g>
+<g stroke="#964524" stroke-width="7" fill="none"><g class="turn-a"><path d="M145 30V69L173 91"/></g><g class="turn-b"><path d="M475 28V53M516 69H491M475 110V85M434 69H459"/><path d="M446 40L464 58" stroke="#174362"/></g></g>
+<g class="feed" fill="#35677e"><path d="M60 135L82 111V135Z"/><rect x="360" y="114" width="120" height="22" rx="3"/></g>
+<g fill="#15354b" text-anchor="middle" font-size="19"><text x="145" y="20">선삭 · 축 끝</text><text x="475" y="20">밀링 · 커터</text><text x="145" y="159">바이트 →</text><text x="475" y="159">블록과 테이블 →</text></g></svg>
+<p>회전은 끝에서, 이송은 옆에서 본 개념도입니다. 시연 속도와 실제 회전수는 다릅니다.</p><button type="button" aria-pressed="false" data-demo>운동 시연 재생</button></div>
+<div class="weekly-table"><p class="hd-cap">자료 2 · 선삭과 밀링 시연 기록 · D는 회전 지름(mm), n은 분당 회전수입니다.</p><table><thead><tr><th>시연</th><th>고정한 것과 움직임</th><th>회전 기록</th></tr></thead><tbody><tr><th>① 선반</th><td>척에 축이 물림. 바이트가 오른쪽으로 이동</td><td>축 Ø30, 1,000회/분</td></tr><tr><th>⑥ 수직 밀링</th><td>블록은 테이블과 함께 이동</td><td>정면 밀링 커터 Ø50, 400회/분</td></tr><tr><th>절삭 속도 V</th><td>3.14 × D × n ÷ 1,000</td><td>단위 m/min</td></tr><tr><th>회전수 n</th><td>1,000 × V ÷ (3.14 × D)</td><td>단위 회/분</td></tr></tbody></table></div>
+<h4>4번 시범 · Ø20인 축이 500회/분 돌면 V는?</h4>
+<div class="weekly-table"><table><thead><tr><th>살펴본 말·수</th><th>생각한 순서</th><th>쓴 답</th></tr></thead><tbody><tr><th>D=20, n=500</th><td>3.14 × 20 × 500 ÷ 1,000</td><td>31.4 m/min</td></tr></tbody></table></div>
+<p><b>짝과 확인</b> 축과 커터 가운데 지금 원을 그리며 도는 쪽은 어느 쪽인가요?</p>
+<p>유인물 5·6번을 따라 푼 뒤 <a href="#response-2">7번 → 과제 2번 2주 · 상대 운동 비교표</a>에 기록하세요. 유인물을 모아 두세요.</p>
+</aside></article>
+<article class="slide" hidden><small>3주 · 1차시</small><h3>칩이 나오는가 — 그리고 몇 개를 만드는가</h3><p>칩을 내며 깎는 <b>절삭가공</b>과, 녹여 붓는 <b>주조</b>, 눌러 모양을 바꾸는 <b>소성가공</b>(단조·압연·프레스)은 칩이 나오는지로 나뉩니다. 주조는 속이 빈 복잡한 모양을 한 번에 만들고, 소성가공은 조직이 치밀해져 강하며 같은 모양을 빨리 찍어 냅니다. 둘 다 모형·금형을 먼저 만들어야 하므로 수량이 많을수록 유리합니다. 절삭은 금형 없이 정밀하게 만들 수 있어 적은 수량과 마지막 다듬질에 알맞습니다.</p><p>시범: 맨홀 뚜껑처럼 크고 무늬가 있는 부품을 수천 개 만들 때는 주조로 모양을 만들고, 맞닿는 테두리만 깎습니다.</p><p><b>같은 부품을 3개만 만들 때도 금형부터 만드는 것이 좋을까요?</b></p>
+<aside class="weekly-guide">
+<h4>3주 활동 · 제작 방식 비교표</h4>
+<p>블록 한 개를 직접 깎는 비용과 금형을 한 번 만드는 비용에 다른 표시를 하세요. 두 견적의 수량을 바꾸며 비교합니다.</p>
+<nav aria-label="3주 활동"><a href="handout/w03.html">3주 유인물</a><a href="handout/m1-plus.html">쉬운 단계와 심화</a><a href="#quick-3">3주 연습</a><a href="#worksheet">모듈 도면·기록표</a></nav>
+<p><a href="index.html?board=1" target="_blank" rel="noopener">전자칠판 1장 열기</a> · 수업 슬라이드 열기 → 📐 절삭의 원리 → 「기계공작법 — 칩이 나오는가로 갈린다」</p>
+
+<div class="weekly-table"><p class="hd-cap">자료 3 · 포장 설비 부품 조달표 · ㉱의 두 견적은 재료와 최종 정밀도가 같습니다.</p><table><thead><tr><th>사례</th><th>형상·요구</th><th>방법 또는 가격</th></tr></thead><tbody><tr><th>㉮ 펌프 몸체</th><td>속이 빈 복잡한 모양 2,000개</td><td>모래틀에 녹여 부음</td></tr><tr><th>㉯ 냉장고 옆판</th><td>두께 0.8 mm 강판 대량</td><td>금형으로 굽힘</td></tr><tr><th>㉰ 크랭크축</th><td>큰 힘을 견디는 조직 대량</td><td>달군 소재를 눌러 단조</td></tr><tr><th>㉱ 블록 A</th><td>각재를 직접 깎음</td><td>개당 8,000원</td></tr><tr><th>㉱ 블록 B</th><td>금형 성형 뒤 기능면만 깎음</td><td>금형 300만 원 + 개당 3,000원</td></tr></tbody></table></div>
+<h4>4번 시범 · B로 100개 만들면 총비용은?</h4>
+<div class="weekly-table"><table><thead><tr><th>살펴본 말·수</th><th>생각한 순서</th><th>쓴 답</th></tr></thead><tbody><tr><th>금형비 한 번</th><td>300만 + 0.3만 × 100</td><td>330만 원</td></tr></tbody></table></div>
+<p><b>짝과 확인</b> 금형 값을 한 개마다 더하면 수량이 많을 때 어떤 오류가 생길까요?</p>
+<p>유인물 5·6번을 따라 푼 뒤 <a href="#response-3">7번 → 과제 3번 3주 · 제작 방식 비교표</a>에 기록하세요. 유인물을 모아 두세요.</p>
+</aside></article>
+<article class="slide" hidden><small>4주 · 1차시</small><h3>표면 요구를 찾고 거친 가공과 다듬질을 나누기</h3><p>도면의 표면 거칠기 값 <b>Ra</b>는 표면 높낮이의 평균 크기(µm)로, 값이 <b>작을수록 매끄러운</b> 면입니다. 다른 부품과 끼워지거나 미끄러지는 면은 작은 Ra가 요구됩니다. 먼저 거친 가공(황삭)으로 대부분을 깎고, 요구가 까다로운 면만 다듬질(정삭)·연삭으로 마무리한 뒤 측정해 확인합니다.</p><p>시범: 공작기계 테이블의 미끄럼 안내면은 Ra 값이 작게 지시되어 있으므로, 밀링으로 거칠게 깎은 뒤 연삭하고 다듬질 뒤에 거칠기를 다시 잽니다.</p><p><b>Ra 값이 큰 면까지 모두 연삭하면 무엇이 손해일까요?</b></p>
+<aside class="weekly-guide">
+<h4>4주 활동 · 표면 요구 표시도</h4>
+<p>Ra는 중심선에서 벗어난 높이 차의 절댓값을 평균한 값입니다. 같은 줄의 지시와 실측을 읽고 큰 쪽을 짚으세요.</p>
+<nav aria-label="4주 활동"><a href="handout/w04.html">4주 유인물</a><a href="handout/m1-plus.html">쉬운 단계와 심화</a><a href="#quick-4">4주 연습</a><a href="#worksheet">모듈 도면·기록표</a></nav>
+<p><a href="index.html?board=21" target="_blank" rel="noopener">전자칠판 21장 열기</a> · 수업 슬라이드 열기 → 🌀 연삭과 드릴링 → 「연삭의 특징 — 자생 작용」</p>
+
+<div class="weekly-table"><p class="hd-cap">자료 4 · 도면 요구와 황삭 뒤 측정 기록 · 이번 도면은 Ra 지시값 이하일 때 해당 항목을 만족합니다.</p><table><thead><tr><th>번호</th><th>용도</th><th>지시 Ra(µm)</th><th>황삭 뒤 Ra(µm)</th></tr></thead><tbody><tr><th>① Ø30</th><td>베어링 끼움</td><td>0.8</td><td>3.2</td></tr><tr><th>② Ø20</th><td>축 둘레</td><td>3.2</td><td>3.2</td></tr><tr><th>⑥ 블록 위</th><td>부품 안착</td><td>3.2</td><td>6.3</td></tr><tr><th>⑦ 블록 아래</th><td>설치 기준</td><td>3.2</td><td>1.6</td></tr></tbody></table></div>
+<h4>4번 시범 · 안내면 지시 1.6, 실측 3.2라면?</h4>
+<div class="weekly-table"><table><thead><tr><th>살펴본 말·수</th><th>생각한 순서</th><th>쓴 답</th></tr></thead><tbody><tr><th>단위는 모두 µm</th><td>3.2가 1.6보다 크다</td><td>다듬질 뒤 재확인</td></tr></tbody></table></div>
+<p><b>짝과 확인</b> 거칠기 측정기와 길이 측정기는 서로 어떤 다른 값을 알려 주나요?</p>
+<p>유인물 5·6번을 따라 푼 뒤 <a href="#response-4">7번 → 과제 4번 4주 · 표면 요구 표시도</a>에 기록하세요. 유인물을 모아 두세요.</p>
+</aside></article>
+<article class="slide" hidden><small>5주 · 2차시</small><h3>공구가 어느 쪽에서 들어가나</h3><p>공구는 한 번 고정한 자세에서 정해진 방향으로만 접근합니다. 수직 밀링이나 드릴링 머신은 위에서, 선반의 바이트는 축의 옆(지름 방향)과 끝면 쪽에서 들어갑니다. 옆면에 난 구멍이나 아래쪽에 숨은 면처럼 그 방향에서 닿지 않는 곳은 공작물을 <b>돌려 물리거나</b> 다른 기계를 써야 하며, 이때 기준이 되는 면도 바뀝니다.</p><p>시범: 상자 모양 부품 안쪽 바닥의 모서리는 위에서 들어간 엔드밀의 반지름만큼 둥글게 남습니다. 날카로운 모서리가 필요하면 다른 가공법을 검토합니다.</p><p><b>돌려 물릴 때마다 생길 수 있는 문제는 무엇일까요?</b></p>
+<aside class="weekly-guide">
+<h4>5주 활동 · 접근 방향 스케치</h4>
+<p>도면을 책상에 놓고 연필을 공구처럼 수직으로 내립니다. ⑨의 입구가 보이려면 종이를 어느 쪽으로 세워야 할까요?</p>
+<nav aria-label="5주 활동"><a href="handout/w05.html">5주 유인물</a><a href="handout/m1-plus.html">쉬운 단계와 심화</a><a href="#quick-5">5주 연습</a><a href="#worksheet">모듈 도면·기록표</a></nav>
+<p><a href="index.html?board=27" target="_blank" rel="noopener">전자칠판 27장 열기</a> · 수업 슬라이드 열기 → 🌀 연삭과 드릴링 → 「드릴링 머신으로 하는 일곱 가지」</p>
+
+<div class="weekly-table"><p class="hd-cap">자료 5 · 수직으로만 접근하는 장비의 두 자세 · 블록은 ⑦이 아래, 축은 키홈이 위인 별도 고정입니다.</p><table><thead><tr><th>번호</th><th>입구와 방향</th><th>도면 지시(mm)</th></tr></thead><tbody><tr><th>③ 키홈</th><td>축 윗부분에 열린 홈</td><td>폭 6, 깊이 3.5</td></tr><tr><th>⑥ 윗면</th><td>블록 위로 노출</td><td>100 × 60</td></tr><tr><th>⑧ 구멍</th><td>윗면에 큰 원 4개</td><td>Ø11 관통, 입구 Ø18 깊이 11</td></tr><tr><th>⑨ 구멍</th><td>블록 앞면에 작은 원</td><td>Ø8 깊이 30</td></tr><tr><th>두 번째 자세</th><td>앞면이 위로 가도록 돌림</td><td>원래 뒷면을 아래로 받침</td></tr></tbody></table></div>
+<h4>4번 시범 · 왼쪽 면에 입구가 있는 구멍의 접근 화살표는?</h4>
+<div class="weekly-table"><table><thead><tr><th>살펴본 말·수</th><th>생각한 순서</th><th>쓴 답</th></tr></thead><tbody><tr><th>왼쪽에서 안쪽으로</th><td>옆면에 수직으로 접근</td><td>왼쪽 → 오른쪽</td></tr></tbody></table></div>
+<p><b>짝과 확인</b> 공구가 닿기만 하면 구멍의 축 방향도 맞을까요?</p>
+<p>유인물 5·6번을 따라 푼 뒤 <a href="#response-5">7번 → 과제 5번 5주 · 접근 방향 스케치</a>에 기록하세요. 유인물을 모아 두세요.</p>
+</aside></article>
+<article class="slide" hidden><small>6주 · 2차시</small><h3>두 후보를 형상과 검사 항목으로 비교하기</h3><p>가공 후보를 고를 때는 ① 그 방법으로 형상을 만들 수 있는가, ② 도면의 치수 공차와 표면 거칠기를 만족하는가, ③ 무엇으로 어떻게 검사하는가, ④ 수량과 시간은 어떤가를 같은 표에 나란히 적습니다. 선정 이유를 쓴 뒤, 판단에 모자란 정보(수량·재료 경도·공차 값 등)를 따로 적습니다.</p><p>시범: 구멍 Ø10 H7에서 후보 A 「드릴로만 뚫기」와 후보 B 「드릴로 뚫고 리머로 다듬기」를 비교하면, H7 공차는 리밍이 맞추기 쉽고 한계 게이지로 통과·정지를 검사할 수 있어 B를 고릅니다.</p><p><b>검사 방법을 정하지 않고 가공법만 고르면 어떤 문제가 생길까요?</b></p>
+<aside class="weekly-guide">
+<h4>6주 활동 · 공법 선정표</h4>
+<p>먼저 시제품의 Ra만 비교한 뒤 지름을 확인하세요. 자료가 없는 항목을 합격으로 적지 않도록 표시합니다.</p>
+<nav aria-label="6주 활동"><a href="handout/w06.html">6주 유인물</a><a href="handout/m1-plus.html">쉬운 단계와 심화</a><a href="#quick-6">6주 연습</a><a href="#worksheet">모듈 도면·기록표</a></nav>
+<p><a href="index.html?board=26" target="_blank" rel="noopener">전자칠판 26장 열기</a> · 수업 슬라이드 열기 → 🌀 연삭과 드릴링 → 「연삭기의 종류와 연삭 균열」</p>
+
+<div class="weekly-table"><p class="hd-cap">자료 6 · ① 베어링 끼움부의 두 후보 · 연삭 뒤에도 치수 검사가 필요합니다.</p><table><thead><tr><th>항목</th><th>도면과 시제품</th><th>비고</th></tr></thead><tbody><tr><th>대상</th><td>강재 축 Ø30 × 60 mm</td><td>거칠기 Ra 0.8 µm 이하</td></tr><tr><th>후보 A</th><td>선반 다듬질 바이트만 사용</td><td>Ra 1.6 µm, Ø30.01</td></tr><tr><th>후보 B</th><td>선삭 뒤 원통 연삭</td><td>Ra 0.6 µm, Ø29.99</td></tr><tr><th>측정기</th><td>바깥지름 마이크로미터 / 거칠기 측정기</td><td>지름 허용차 자료 없음</td></tr></tbody></table></div>
+<h4>4번 시범 · 다른 면의 지시가 Ra 3.2 이하이고 측정값이 1.6이면?</h4>
+<div class="weekly-table"><table><thead><tr><th>살펴본 말·수</th><th>생각한 순서</th><th>쓴 답</th></tr></thead><tbody><tr><th>지시 3.2, 실측 1.6</th><td>1.6 ≤ 3.2</td><td>거칠기 기준 충족</td></tr></tbody></table></div>
+<p><b>짝과 확인</b> 두 지름이 모두 30에 가까운데 합격을 말하려면 무엇이 더 필요한가요?</p>
+<p>유인물 5·6번을 따라 푼 뒤 <a href="#response-6">7번 → 과제 6번 6주 · 공법 선정표</a>에 기록하세요. 기록을 모아 답안 파일을 제출하세요.</p>
+</aside></article><div class="controls"><button id="prev" type="button">이전 장</button><output id="position" aria-live="polite"></output><button id="next" type="button">다음 장</button></div></section>
+<section id="practice"><h2>주차별 연습</h2><p>학습지 부품과 다른 예로 한 문항씩 풀어 보세요. 한 번 고르면 풀이가 나옵니다.</p><div class="practice-grid"><div id="quick-1" class="quick" data-correct="1" data-explanation="원판 모양 기어 소재의 바깥 둘레는 축을 중심으로 둥근 면이므로 원통면입니다. 양 옆의 납작한 면이 평면입니다."><small>1주 · 면 나누기</small><p><b>원판 모양 기어 소재(블랭크)의 바깥 둘레 면은?</b></p><button type="button">평면</button><button type="button">원통면</button><p role="status"></p></div>
+<div id="quick-2" class="quick" data-correct="0" data-explanation="드릴링 머신은 드릴(공구)이 회전해 절삭 운동을 하고, 축 방향으로 내려가며 이송합니다. 공작물은 바이스에 고정되어 있습니다."><small>2주 · 상대 운동</small><p><b>드릴링 머신으로 구멍을 뚫을 때 회전하는 쪽은?</b></p><button type="button">공구(드릴)</button><button type="button">공작물</button><p role="status"></p></div>
+<div id="quick-3" class="quick" data-correct="0" data-explanation="프레스는 판을 눌러 모양을 바꾸는 소성가공이라 칩이 나오지 않습니다. 밀링은 칩을 내는 절삭가공입니다."><small>3주 · 제작 방식</small><p><b>칩이 나오지 않는 가공은?</b></p><button type="button">프레스 굽힘</button><button type="button">엔드밀 홈 가공</button><p role="status"></p></div>
+<div id="quick-4" class="quick" data-correct="1" data-explanation="Ra는 표면 높낮이의 평균 크기라서 값이 작을수록 매끄럽습니다. Ra 0.4가 Ra 6.3보다 훨씬 고운 면입니다."><small>4주 · 표면 요구</small><p><b>Ra 6.3과 Ra 0.4 가운데 더 매끄러운 면을 요구하는 것은?</b></p><button type="button">Ra 6.3</button><button type="button">Ra 0.4</button><p role="status"></p></div>
+<div id="quick-5" class="quick" data-correct="1" data-explanation="수직 밀링의 엔드밀은 위에서 들어가므로 윗면에서 보이지 않는 아랫면 홈에는 닿지 않습니다. 공작물을 뒤집어 다시 물려야 합니다."><small>5주 · 접근 방향</small><p><b>수직 밀링에 고정한 판의 아랫면에 홈이 있다. 위에서 들어가는 엔드밀로 그대로 깎을 수 있는가?</b></p><button type="button">그대로 깎을 수 있다</button><button type="button">뒤집어 다시 물려야 한다</button><p role="status"></p></div>
+<div id="quick-6" class="quick" data-correct="0" data-explanation="후보는 먼저 도면 요구(치수 공차·표면 거칠기)를 만족하는지와 그것을 무엇으로 검사할지로 비교합니다. 기계 가격은 그다음입니다."><small>6주 · 선정 기준</small><p><b>두 가공 후보를 비교할 때 가장 먼저 대조할 것은?</b></p><button type="button">도면의 공차·거칠기를 만족하고 검사할 수 있는가</button><button type="button">어느 기계가 더 비싼가</button><p role="status"></p></div></div></section>
 <section id="worksheet"><h2>부품 형상과 가공법 선정 학습지</h2><p class="paper">기계공작법 1~3차시 · 1~6주　반 ______　번호 ______　이름 ____________</p><div class="model"><svg viewBox="0 38 640 196" role="img" aria-labelledby="ptitle pdesc"><title id="ptitle">가상 부품 두 개: 롤러 축과 받침 블록</title><desc id="pdesc">(가) 롤러 축은 지름 30 길이 60 부분과 지름 20 길이 50 부분이 이어진 단 붙은 축이다. 지름 20 부분 위에 폭 6 길이 30인 키홈이 있고 왼쪽 끝에 센터 구멍이 있다. 번호 ①은 지름 30 부분, ②는 지름 20 부분, ③은 키홈, ④는 끝면, ⑤는 센터 구멍을 가리킨다. (나) 받침 블록은 가로 100 세로 60 높이 40인 블록을 위에서 본 모양으로, 네 모서리 가까이 지름 11 관통 구멍과 지름 18 카운터 보링이 있고 앞면에서 지름 8 구멍이 깊이 30까지 숨은선으로 보인다. ⑥은 윗면, ⑦은 아랫면, ⑧은 네 구멍, ⑨는 앞면 구멍을 가리킨다.</desc>
 <g fill="none" stroke="#1d4350" stroke-width="0.8" stroke-dasharray="14 3 2 3"><path d="M18 110H264M440 92V154M360 98H520"/></g>
 <g fill="none" stroke="#1d4350" stroke-width="2.2"><path d="M30 80H150V90H250V130H150V140H30Z"/><rect x="170" y="104" width="60" height="12" rx="6"/><rect x="360" y="50" width="160" height="96"/><circle cx="379.2" cy="69.2" r="8.8"/><circle cx="500.8" cy="69.2" r="8.8"/><circle cx="379.2" cy="126.8" r="8.8"/><circle cx="500.8" cy="126.8" r="8.8"/></g>
@@ -32,12 +111,12 @@
 <div class="task-row"><b>6주 · 공법 선정표</b><p>①에 대해 후보 A 「선반 다듬질 바이트로만 마무리」와 후보 B 「선삭 뒤 원통 연삭」을 형상·검사 항목으로 비교해 고르고, 보완할 정보를 쓰세요.</p><div class="write"></div><div class="write"></div><div class="write"></div></div>
 <button id="print" type="button">빈 학습지 A4 인쇄</button></section>
 <section id="assignment"><h2>개인 파일 과제 · 부품 형상과 가공법 선정</h2><a href="#worksheet">부품 그림·도면 지시·제작 사례 다시 보기</a><form id="answer" data-tool="processselect" data-task="기계공작법 1~3차시 · 부품 형상에 맞는 가공법 고르기"><div class="identity"><label>반<input name="cls" maxlength="40" required></label><label>번호<input name="num" maxlength="20" required></label><label>이름<input name="student" maxlength="40" required></label></div>
-<label>1주 · 가공 면 분류도<textarea name="part1" placeholder="①~⑨를 평면·원통면·구멍으로 나누고, 각 무리를 만드는 공작물·공구의 움직임을 쓰세요." maxlength="700" required></textarea></label>
-<label>2주 · 상대 운동 비교표<textarea name="part2" placeholder="①을 선반으로, ⑥을 밀링으로 깎을 때 절삭 운동·이송 운동을 하는 쪽과 공구 이름을 쓰세요." maxlength="700" required></textarea></label>
-<label>3주 · 제작 방식 비교표<textarea name="part3" placeholder="㉮~㉰의 제작 방식과, ㉱에서 10개·5,000개일 때 달라지는 점과 까닭을 쓰세요." maxlength="700" required></textarea></label>
-<label>4주 · 표면 요구 표시도<textarea name="part4" placeholder="표면 요구가 있는 지시와, 거친 가공 뒤 다듬질하고 다시 확인할 면과 까닭을 쓰세요." maxlength="700" required></textarea></label>
-<label>5주 · 접근 방향 스케치<textarea name="part5" placeholder="③·⑥·⑧·⑨의 공구 접근 방향과, 한 방향에서 어려운 곳과 바뀌는 기준면을 쓰세요." maxlength="700" required></textarea></label>
-<label>6주 · 공법 선정표<textarea name="part6" placeholder="①의 후보 A·B를 형상·검사 항목으로 비교해 고른 까닭과 보완할 정보를 쓰세요." maxlength="900" required></textarea></label><button class="primary" type="submit">답안 파일 내려받기</button><p role="status" id="status"></p><p>내려받은 파일을 선생님이 안내한 곳에 제출하세요.</p></form></section><nav class="module-nav screen" aria-label="과목 안 이동"><a href="index.html">← 기계공작법·절삭가공 홈(배우기·게임)</a></nav></main><script>'use strict';
+<p class="answer-note" id="response-1"><a href="handout/w01.html">1주 유인물 7번</a> → 과제 1번</p><label>1주 · 가공 면 분류도<textarea name="part1" placeholder="①~⑨를 평면·원통면·구멍으로 나누고, 각 무리를 만드는 공작물·공구의 움직임을 쓰세요." maxlength="700" required></textarea></label>
+<p class="answer-note" id="response-2"><a href="handout/w02.html">2주 유인물 7번</a> → 과제 2번</p><label>2주 · 상대 운동 비교표<textarea name="part2" placeholder="①을 선반으로, ⑥을 밀링으로 깎을 때 절삭 운동·이송 운동을 하는 쪽과 공구 이름을 쓰세요." maxlength="700" required></textarea></label>
+<p class="answer-note" id="response-3"><a href="handout/w03.html">3주 유인물 7번</a> → 과제 3번</p><label>3주 · 제작 방식 비교표<textarea name="part3" placeholder="㉮~㉰의 제작 방식과, ㉱에서 10개·5,000개일 때 달라지는 점과 까닭을 쓰세요." maxlength="700" required></textarea></label>
+<p class="answer-note" id="response-4"><a href="handout/w04.html">4주 유인물 7번</a> → 과제 4번</p><label>4주 · 표면 요구 표시도<textarea name="part4" placeholder="표면 요구가 있는 지시와, 거친 가공 뒤 다듬질하고 다시 확인할 면과 까닭을 쓰세요." maxlength="700" required></textarea></label>
+<p class="answer-note" id="response-5"><a href="handout/w05.html">5주 유인물 7번</a> → 과제 5번</p><label>5주 · 접근 방향 스케치<textarea name="part5" placeholder="③·⑥·⑧·⑨의 공구 접근 방향과, 한 방향에서 어려운 곳과 바뀌는 기준면을 쓰세요." maxlength="700" required></textarea></label>
+<p class="answer-note" id="response-6"><a href="handout/w06.html">6주 유인물 7번</a> → 과제 6번</p><label>6주 · 공법 선정표<textarea name="part6" placeholder="①의 후보 A·B를 형상·검사 항목으로 비교해 고른 까닭과 보완할 정보를 쓰세요." maxlength="900" required></textarea></label><button class="primary" type="submit">답안 파일 내려받기</button><p role="status" id="status"></p><p>내려받은 파일을 선생님이 안내한 곳에 제출하세요.</p></form></section><nav class="module-nav screen" aria-label="과목 안 이동"><a href="index.html">← 기계공작법·절삭가공 홈(배우기·게임)</a></nav></main><script>'use strict';
 const slides = Array.from(document.querySelectorAll('.slide'));
 const prev = document.querySelector('#prev');
 const next = document.querySelector('#next');
@@ -52,7 +131,9 @@ function showSlide(index) {
 }
 prev.addEventListener('click', () => showSlide(current - 1));
 next.addEventListener('click', () => showSlide(current + 1));
-showSlide(0);
+const chosenWeek = Number(new URLSearchParams(location.search).get('w'));
+const startAt = slides.findIndex(s => parseInt(s.querySelector('small').textContent,10) === chosenWeek);
+showSlide(Math.max(0,startAt));
 
 document.querySelectorAll('.quick').forEach(card => {
   const choices = card.querySelectorAll('button');
@@ -65,6 +146,12 @@ document.querySelectorAll('.quick').forEach(card => {
 });
 document.querySelector('#print').addEventListener('click', () => window.print());
 
+const demo = document.querySelector('[data-demo]');
+demo.addEventListener('click', () => {
+  const playing = demo.closest('.demo-view').classList.toggle('playing');
+  demo.setAttribute('aria-pressed',String(playing));
+  demo.textContent = playing ? '운동 시연 멈춤' : '운동 시연 재생';
+});
 const form = document.querySelector('#answer');
 let previous = '';
 let id = '';
@@ -97,4 +184,5 @@ form.addEventListener('submit', event => {
   document.querySelector('#status').textContent = '답안 파일을 내려받았습니다. 선생님이 안내한 곳에 제출하세요.';
 });</script>
 <script src="https://hongyul67-cpu.github.io/links/answer-submit.js" defer></script>
+<script src="https://hongyul67-cpu.github.io/links/lesson-nav.js" defer></script>
 </body></html>

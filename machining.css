@@ -14,3 +14,46 @@
 }
 
 .stage-sheet{table-layout:fixed;margin-top:3mm}.stage-sheet tbody th{height:12.0mm}.stage-sheet th{overflow-wrap:anywhere}
+/* 주차별 연결 */
+@media screen {
+  .tool-mobile{display:none}
+  .weekly-guide {margin-top:1rem;padding-top:.8rem;border-top:1px solid #8fb0bc}
+  .weekly-guide h4 {font-size:1.08em;line-height:1.4;margin:.8rem 0 .3rem}
+  .weekly-guide nav{position:static;display:flex;flex-wrap:wrap;gap:.45rem;padding:0;margin:.75rem 0}
+  .weekly-guide nav a {padding:.6rem .72rem;white-space:normal;line-height:1.4;background:#fff;border:1px solid #7896a1}
+  .weekly-guide a,.answer-note a {color:#104766;text-decoration:underline}
+  .weekly-table {background:white;padding:.5rem;border-radius:.5rem;color:#15354b}
+  .weekly-table svg,.demo-view svg {width:100%;height:auto;max-width:720px}
+  .weekly-table table {width:100%;min-width:0;border-collapse:collapse;font-size:.95em;line-height:1.4}
+  .weekly-table th,.weekly-table td {border:1px solid #90a6b1;text-align:left;padding:.45rem;word-break:keep-all;overflow-wrap:anywhere}
+  .weekly-table th {background:#eff4f6}
+  .hd-cap {font-weight:650}
+  .answer-note,.quick {scroll-margin-top:8rem}
+  .quick:target,.answer-note:target {outline:2px solid #186a7d;outline-offset:3px}
+  .answer-note {margin:1.35rem 0 .25rem;padding:.35rem .65rem;border-left:3px solid #226e85;background:#eff6f8}
+  .demo-view {background:#fff;padding:.7rem;margin:1rem 0}
+  .demo-view .turn-a,.demo-view .turn-b {animation:turnPart 2.4s linear infinite paused}
+  .demo-view .turn-a {transform-origin:145px 69px}
+  .demo-view .turn-b {transform-origin:475px 69px}
+  .demo-view .feed {animation:feedPart 4.8s linear infinite paused}
+  .demo-view.playing .turn-a,.demo-view.playing .turn-b,.demo-view.playing .feed {animation-play-state:running}
+  @keyframes turnPart {to{transform:rotate(360deg)}}
+  @keyframes feedPart {to{transform:translateX(135px)}}
+  @media(max-width:520px) {
+    .weekly-table{padding:.42rem;overflow-x:auto}
+    .weekly-table th,.weekly-table td {padding:.36rem;font-size:15px}
+    .weekly-table table {min-width:0;width:100%;table-layout:auto}
+    .weekly-table svg {min-width:0}
+    .weekly-table td,.weekly-table th{word-break:normal;padding:.32rem .25rem}
+    .weekly-table svg[aria-label^="바이트"] {display:none}
+    .weekly-table .tool-mobile {display:block}
+    .weekly-table .tool-mobile svg{display:block}
+    .demo-view {overflow-x:auto}
+    .demo-view svg {min-width:0}
+    .demo-view svg text {font-size:24px}
+    .demo-view {padding:.65rem .4rem}
+    #slides .slide {padding:.6rem}
+    .stage-sheet {font-size:14px}
+  }
+}
+@media print{.weekly-guide,.answer-note{display:none!important}}

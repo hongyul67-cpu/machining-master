@@ -138,7 +138,7 @@ span.gi-veil{display:inline-block}
     <button class="tab"    data-view="wrong">📕 오답노트</button>
     <button class="tab boardbtn" type="button" onclick="openBoardPro()">📽️ 수업 슬라이드 열기</button>
   </div>
-  <p class="lesson-links" style="margin:.4rem 0 .9rem;display:flex;gap:.5rem;flex-wrap:wrap"><a href="process-select.html" style="font-weight:700">🧭 1~3차시 수업 · 부품 형상에 맞는 가공법 고르기</a> <a href="chip-wear.html" style="font-weight:700">🔍 4~6차시 수업 · 칩과 공구 마모로 절삭 상태 읽기</a> <a href="process-check.html" style="font-weight:700">📐 7~8차시 수업 · 공정 순서와 측정 위치 정하기</a></p>
+  <details class="lesson-files" style="margin:.5rem 0 1rem"><summary style="padding:.7rem .3rem;cursor:pointer;font-weight:700">주차별 인쇄 자료와 연계 수업</summary><div style="display:flex;gap:.45rem;flex-wrap:wrap;margin:.7rem 0"><a href="handout/w01.html" style="display:block;background:#edf4f9;border-radius:7px;color:#124568;padding:.65rem">1주 · 가공 면 분류도</a><a href="handout/w02.html" style="display:block;background:#edf4f9;border-radius:7px;color:#124568;padding:.65rem">2주 · 상대 운동 비교표</a><a href="handout/w03.html" style="display:block;background:#edf4f9;border-radius:7px;color:#124568;padding:.65rem">3주 · 제작 방식 비교표</a><a href="handout/w04.html" style="display:block;background:#edf4f9;border-radius:7px;color:#124568;padding:.65rem">4주 · 표면 요구 표시도</a><a href="handout/w05.html" style="display:block;background:#edf4f9;border-radius:7px;color:#124568;padding:.65rem">5주 · 접근 방향 스케치</a><a href="handout/w06.html" style="display:block;background:#edf4f9;border-radius:7px;color:#124568;padding:.65rem">6주 · 공법 선정표</a><a href="handout/w07.html" style="display:block;background:#edf4f9;border-radius:7px;color:#124568;padding:.65rem">7주 · 칩 외관 관찰표</a><a href="handout/w08.html" style="display:block;background:#edf4f9;border-radius:7px;color:#124568;padding:.65rem">8주 · 칩 전후 비교 메모</a><a href="handout/w09.html" style="display:block;background:#edf4f9;border-radius:7px;color:#124568;padding:.65rem">9주 · 마모 위치 표시도</a><a href="handout/w10.html" style="display:block;background:#edf4f9;border-radius:7px;color:#124568;padding:.65rem">10주 · 공구 상태 대조표</a><a href="handout/w11.html" style="display:block;background:#edf4f9;border-radius:7px;color:#124568;padding:.65rem">11주 · 표면·공구 근거표</a><a href="handout/w12.html" style="display:block;background:#edf4f9;border-radius:7px;color:#124568;padding:.65rem">12주 · 칩·공구 상태 관찰 기록</a><a href="handout/w13.html" style="display:block;background:#edf4f9;border-radius:7px;color:#124568;padding:.65rem">13주 · 공정 순서 초안</a><a href="handout/w14.html" style="display:block;background:#edf4f9;border-radius:7px;color:#124568;padding:.65rem">14주 · 기준면 인계도</a><a href="handout/w15.html" style="display:block;background:#edf4f9;border-radius:7px;color:#124568;padding:.65rem">15주 · 측정 위치 목록</a><a href="handout/w16.html" style="display:block;background:#edf4f9;border-radius:7px;color:#124568;padding:.65rem">16주 · 중간 검사 추가안</a><a href="handout/w17.html" style="display:block;background:#edf4f9;border-radius:7px;color:#124568;padding:.65rem">17주 · 가공·검사 공정표</a></div><p>관련 과목 · <a href="https://hongyul67-cpu.github.io/links-master/semester/cnc.html">컴퓨터 수치제어 가공</a> · <a href="https://hongyul67-cpu.github.io/links-master/semester/welding.html">용접</a> · <a href="https://hongyul67-cpu.github.io/links-master/semester/assembly.html">기계수동조립</a></p></details><p class="lesson-links" style="margin:.4rem 0 .9rem;display:flex;gap:.5rem;flex-wrap:wrap"><a href="process-select.html" style="font-weight:700">🧭 1~3차시 수업 · 부품 형상에 맞는 가공법 고르기</a> <a href="chip-wear.html" style="font-weight:700">🔍 4~6차시 수업 · 칩과 공구 마모로 절삭 상태 읽기</a> <a href="process-check.html" style="font-weight:700">📐 7~8차시 수업 · 공정 순서와 측정 위치 정하기</a></p>
 
   <div id="view"></div>
 </div>
@@ -1204,6 +1204,10 @@ function openBoardPro(){
              desc:'슬라이드 '+list.length+'장 · '+list[0].t,
              run:{ kind:'lesson', deck:list } };
   });
+  const requested = Number(new URLSearchParams(location.search).get('board'));
+  if (Number.isInteger(requested) && requested > 0 && requested <= ALL.length) {
+    menu.unshift({icon:'📍',wide:true,title:'이번 주 강의 · '+requested+'장',desc:ALL[requested-1].t,run:{kind:'lesson',deck:ALL.slice(requested-1)}});
+  }
   menu.push({ icon:'📚', wide:true, title:'전체 이어서 ('+ALL.length+'장)',
               desc:'절삭의 원리부터 열처리까지 순서대로 진행합니다.',
               run:{ kind:'lesson', deck:ALL } });
@@ -1859,5 +1863,16 @@ render('learn');
 <script src="https://hongyul67-cpu.github.io/links/reset.js"></script>
 <script src="https://hongyul67-cpu.github.io/links/backbar.js"></script>
 <script src="https://hongyul67-cpu.github.io/links/chalk.js"></script>
+<script src="https://hongyul67-cpu.github.io/links/lesson-nav.js" defer></script>
+<script>
+window.addEventListener('load',()=>{
+  const b = Number(new URLSearchParams(location.search).get('board'));
+  if (Number.isInteger(b) && b>0 && b<=(window.LESSON||[]).length && window.BoardPro) {
+    openBoardPro();
+    const button = document.querySelector('#bp-grid button[data-k="0"]');
+    if(button && button.textContent.includes('이번 주 강의')) button.click();
+  }
+});
+</script>
 </body>
 </html>
