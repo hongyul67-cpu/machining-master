@@ -45,7 +45,8 @@
     .weekly-table table {min-width:0;width:100%;table-layout:auto}
     .weekly-table svg {min-width:0}
     .weekly-table td,.weekly-table th{word-break:normal;padding:.32rem .25rem}
-    .weekly-table svg[aria-label^="바이트"] {display:none}
+    .weekly-table>svg[aria-label^="바이트"] {display:none!important}
+    .weekly-table tr th:first-child{min-width:4.4em;word-break:keep-all}
     .weekly-table .tool-mobile {display:block}
     .weekly-table .tool-mobile svg{display:block}
     .demo-view {overflow-x:auto}
