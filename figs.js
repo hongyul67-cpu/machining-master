@@ -119,7 +119,7 @@ var FIGS = (function () {
       s += t(312, 214, '배분력', { b: 1, c: C.green, ans: 1 });
       s += arrow(246, 206, 196, 206, { c: C.sub, w: 1.8, head: 9 }) + t(190, 206, '이송 방향', { a: 'e', size: 13, c: C.sub });
       s += t(22, 264, '⊗ 종이 속으로 = 절삭 방향', { size: 13, c: C.sub });
-      s += t(22, 290, '크기 : 주분력 > 배분력 > 이송분력', { size: 15, b: 1, ans: 1 });
+      s += t(22, 290, '예시 · 주분력 > 배분력 > 이송분력', { size: 15, b: 1, ans: 1 });
       return F.svg(480, 308, s);
     } },
 
@@ -248,7 +248,7 @@ var FIGS = (function () {
       s += F.circle(cx, cy + r, 25, { fill: C.orangeL, c: C.orange, label: '분열', size: 15 });
       s += F.circle(cx - r, cy, 25, { fill: C.orangeL, c: C.orange, label: '탈락', size: 15 });
       s += t(cx, cy, '반복', { a: 'm', b: 1, size: 15 });
-      s += t(cx, 238, '한 주기 1/100 ~ 1/300초', { a: 'm', size: 13, c: C.sub });
+      s += t(cx, 238, '주기는 절삭 조건에 따라 변함', { a: 'm', size: 13, c: C.sub });
       return F.svg(480, 256, s);
     } },
 
@@ -336,7 +336,7 @@ var FIGS = (function () {
         s += t(x0 + 80, 178, N[i], { a: 'm', b: 1 });
         s += t(x0 + 80, 202, S[i], { a: 'm', size: 13, c: C.sub });
       });
-      s += t(80, 226, '가장 좋다', { a: 'm', size: 13, b: 1, c: C.green });
+      s += t(80, 226, '길게 이어짐', { a: 'm', size: 13, b: 1, c: C.green });
       s += t(400, 226, '압력이 매우 높다', { a: 'm', size: 13, b: 1, c: C.red });
       return F.svg(480, 244, s);
     } },
@@ -504,7 +504,7 @@ var FIGS = (function () {
         s += arrow(cx - 26, 186, cx + 26, 186, { c: C.green }) + t(cx - 36, 186, '이송', { a: 'e', size: 14, b: 1, c: C.green });
         s += t(cx, 216, up ? '상향 절삭' : '하향 절삭', { a: 'm', b: 1, size: 17, ans: 1 });
         s += t(cx, 240, up ? '회전과 이송이 반대' : '회전과 이송이 같은 방향', { a: 'm', size: 14, ans: 1 });
-        s += t(cx, 262, up ? '표면이 거칠다 · 백래시 영향 없음' : '표면이 곱다 · 백래시 제거 필요', { a: 'm', size: 13, c: C.sub, ans: 1 });
+        s += t(cx, 262, up ? '칩 두께가 점점 커짐' : '끌림과 백래시 주의', { a: 'm', size: 13, c: C.sub, ans: 1 });
       });
       return F.svg(480, 280, s);
     } },
@@ -1118,7 +1118,7 @@ var FIGS = (function () {
       return F.svg(480, 216, s);
     } },
 
-  'heat-treat': { cards: ['열처리 조직의 경도 순서'],
+  'heat-treat': { cards: ['강의 열처리와 조직'],
     cap: '열처리 네 가지 — 가열한 뒤 어떻게 식히느냐 (온도·시간 수치 없는 개념 그림)',
     draw: function () {
       var s = arrow(50, 230, 456, 230) + arrow(50, 230, 50, 20);
